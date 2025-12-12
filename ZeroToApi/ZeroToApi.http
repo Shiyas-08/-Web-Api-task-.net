@@ -1,0 +1,6 @@
+@ZeroToApi_HostAddress = http://localhost:5078
+
+GET {{ZeroToApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
